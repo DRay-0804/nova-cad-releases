@@ -27,6 +27,11 @@ Im Browser ohne Installation: <https://cad.designaddicted.de/app/>
 2. Im Ordner **Nova CAD** auf **Nova CAD.exe** doppelklicken.
 3. Bei „Der Computer wurde durch Windows geschützt“: **Weitere Informationen → Trotzdem ausführen**.
 
+## ⌨️ Tastenkürzel zum Ausdrucken
+[![Nova CAD Tastenkürzel](docs/tastenkuerzel.jpg)](docs/Nova-CAD-Tastenkuerzel.pdf)
+
+**[PDF herunterladen (A4 quer)](docs/Nova-CAD-Tastenkuerzel.pdf)** – unter Windows gilt Strg statt ⌘.
+
 ## 🔄 Updates
 Kommen automatisch: In der App erscheint oben ein goldener Knopf **„Update x.y.z“** – Klick, fertig.
 Sofort prüfen: auf die Versionsnummer oben links klicken.
