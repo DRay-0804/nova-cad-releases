@@ -1,0 +1,17 @@
+name: Fehler melden
+description: Etwas funktioniert nicht wie erwartet
+labels: [bug]
+body:
+  - type: textarea
+    id: was
+    attributes: { label: Was ist passiert?, description: "Was hast du gemacht, was hast du erwartet, was kam stattdessen?" }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: Version, description: "steht oben links in der App, z. B. v1.8.0", placeholder: v1.8.0 }
+  - type: dropdown
+    id: wo
+    attributes: { label: Wo?, options: [Mac (Apple-Chip), Mac (Intel), Windows, Browser, iPad] }
+  - type: textarea
+    id: anhang
+    attributes: { label: Screenshot oder Projektdatei, description: "Einfach per Drag & Drop hier ablegen" }

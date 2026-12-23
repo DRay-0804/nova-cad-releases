@@ -1,0 +1,8 @@
+name: Wunsch / Idee
+description: Eine Funktion vorschlagen
+labels: [enhancement]
+body:
+  - type: textarea
+    id: wunsch
+    attributes: { label: Was wünschst du dir?, description: "Wofür brauchst du es? Gibt es ein Vorbild (z. B. Shapr3D, Fusion)?" }
+    validations: { required: true }
